@@ -1,6 +1,6 @@
 # VTX (Vitta Tax Systems) — Enterprise Offline GST Billing & Accounting for Windows PC & USB Pen Drive
 
-Official portable release distribution for **[VTX — Vitta Tax Systems](https://vtxbilling.ai.studio)**.
+Official portable release distribution for **[VTX — Vitta Tax Systems](vtxbill.app)**.
 
 VTX is a fast, 100% offline Indian GST billing, inventory, payroll, and accounting engine built for Indian traders, wholesalers, pharma/FMCG distributors, manufacturers, job workers, and CA firms. It runs directly from any Windows 10/11 PC or USB Pen Drive (`33.5 MB` self-contained plug-and-play ZIP — **zero Node.js or heavy installation required**).
 
